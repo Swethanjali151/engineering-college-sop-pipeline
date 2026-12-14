@@ -127,3 +127,22 @@ sop-pipeline --mode both --run-id demo-repair --resume --repair CH03 --fault-pro
 ```
 
 *(If running without `pip install -e .`, invoke `PYTHONPATH=src python -m sop_pipeline.cli ...`.)*
+
+---
+
+## 6. Local Web Dashboard & GitHub Pages Live Deployment
+
+### Run Local Web Dashboard + Live Python API (`http://127.0.0.1:8000`)
+```powershell
+$env:PYTHONPATH = "src"
+python -m sop_pipeline.web --host 127.0.0.1 --port 8000
+```
+Open `http://127.0.0.1:8000` in your browser to inspect chapters, RAG chunks, 100-point rubric scores, run live pipeline modes, trigger fault profiles, and run targeted chapter repair.
+
+### Publish Live via GitHub Pages (`docs/`)
+`docs/` contains a self-contained static build (`index.html`, `styles.css`, `app.js`, and pre-computed `data/sop_showcase.json` regenerated via `python scripts/generate_docs_data.py`).
+1. Push the repository to GitHub (`main` branch).
+2. Open **Repository -> Settings -> Pages**.
+3. Under **Build and deployment**, set **Source** = `Deploy from a branch`, **Branch** = `main`, **Folder** = `/docs`, and click **Save**.
+4. Your live site will publish at `https://<your-username>.github.io/<repo-name>/`.
+

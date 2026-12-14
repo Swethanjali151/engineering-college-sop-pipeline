@@ -12,6 +12,7 @@ dependencies = []
 
 [project.scripts]
 sop-pipeline = "sop_pipeline.cli:main"
+sop-pipeline-web = "sop_pipeline.web:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

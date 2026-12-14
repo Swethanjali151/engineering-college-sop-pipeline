@@ -172,6 +172,49 @@ class TestCLIAndResume(unittest.TestCase):
             self.assertEqual(manifest["chapters"][cid], ChapterStatus.AUDITED_PASS.value)
         self.assertFalse((self.output_dir / "audit-isolate" / "SOP_COMPLETE.md").exists())
 
+    def test_web_dashboard_server_and_github_pages_assets(self) -> None:
+        import io
+        from unittest.mock import MagicMock
+        from sop_pipeline.web import SOPWebHandler
+
+        self.assertTrue((PROJECT_ROOT / "docs" / "index.html").exists())
+        self.assertTrue((PROJECT_ROOT / "docs" / "styles.css").exists())
+        self.assertTrue((PROJECT_ROOT / "docs" / "app.js").exists())
+        showcase = json.loads((PROJECT_ROOT / "docs" / "data" / "sop_showcase.json").read_text(encoding="utf-8"))
+        self.assertIn("none", showcase["scenarios"])
+        self.assertTrue(showcase["scenarios"]["none"]["result"]["published"])
+
+        # Exercise SOPWebHandler /api/health and /api/run without binding a socket
+        out_buf = io.BytesIO()
+        handler = SOPWebHandler.__new__(SOPWebHandler)
+        handler.path = "/api/health"
+        handler.wfile = out_buf
+        handler.send_response = MagicMock()
+        handler.send_header = MagicMock()
+        handler.end_headers = MagicMock()
+        handler.do_GET()
+        health = json.loads(out_buf.getvalue().decode("utf-8"))
+        self.assertTrue(health["ok"])
+        self.assertEqual(health["mode"], "local_live")
+
+        req_body = json.dumps({"mode": "both", "run_id": "web-unit-test", "fault_profile": "none"}).encode("utf-8")
+        post_out = io.BytesIO()
+        post_handler = SOPWebHandler.__new__(SOPWebHandler)
+        post_handler.path = "/api/run"
+        post_handler.headers = {"Content-Length": str(len(req_body))}
+        post_handler.rfile = io.BytesIO(req_body)
+        post_handler.wfile = post_out
+        post_handler.send_response = MagicMock()
+        post_handler.send_header = MagicMock()
+        post_handler.end_headers = MagicMock()
+        try:
+            post_handler.do_POST()
+            post_payload = json.loads(post_out.getvalue().decode("utf-8"))
+            self.assertTrue(post_payload["result"]["published"])
+            self.assertEqual(post_payload["result"]["exit_code"], ExitCode.SUCCESS)
+        finally:
+            shutil.rmtree(PROJECT_ROOT / "runs" / "web-unit-test", ignore_errors=True)
+
 
 if __name__ == "__main__":
     unittest.main()

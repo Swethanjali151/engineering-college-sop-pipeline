@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EC-MWCR-SOP-2026 | Engineering College Crisis Response SOP Pipeline</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="helpline-bar">
+    <div class="helpline-inner">
+      <span class="badge-emergency">24/7 EMERGENCY LOCK (STATIC REGISTRY v2026.1.0)</span>
+      <span>National Emergency: <strong>112</strong></span>
+      <span>Tele-MANAS: <strong>14416</strong> / <strong>1800-891-4416</strong></span>
+      <span>KIRAN: <strong>1800-599-0019</strong></span>
+      <span>MHA 2017 Sec 115: <strong>Zero-Punitive Care</strong></span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">PIPELINE &amp; AGENTS — APPLIED AI / PYTHON ENGINEERING</p>
+        <h1>Engineering College Mental Wellness Crisis Response SOP</h1>
+        <p class="subtitle">
+          Grounded hybrid RAG (SQLite FTS5 + TF-IDF + RRF), static-registry enforcement,
+          100-point rubric auditing, atomic checkpointing, and fault-injection verification.
+        </p>
+      </div>
+      <div class="mode-pill-wrap">
+        <span id="runtimeModeBadge" class="mode-pill mode-static">Detecting Runtime...</span>
+        <span id="campusNameBadge" class="campus-pill">Loading campus...</span>
+      </div>
+    </section>
+
+    <section class="control-panel card">
+      <div class="control-grid">
+        <label>
+          <span>Pipeline Scenario / Fault Profile</span>
+          <select id="faultSelect">
+            <option value="none">Clean Happy Path (All 8 Chapters Published)</option>
+            <option value="malformed_json">Fault: Malformed / Truncated JSON (CH02)</option>
+            <option value="unresolved_placeholder">Fault: Unresolved Placeholder [TBD] (CH03)</option>
+            <option value="unsupported_claim">Fault: Unsupported Claim / Fabricated Citation (CH02)</option>
+            <option value="rag_no_evidence">Fault: RAG Insufficient Evidence Abstention (CH04)</option>
+            <option value="static_conflict">Fault: Static Registry SLA / Helpline Conflict (CH03)</option>
+            <option value="provider_timeout">Fault: Provider Timeout / Retry Exhaustion (CH03)</option>
+            <option value="cross_chapter_contradiction">Fault: Cross-Chapter Contradiction (CH06)</option>
+            <option value="injection_leak">Fault: Prompt-Injection Leak Caught by Auditor (CH04)</option>
+          </select>
+        </label>
+
+        <label id="modeSelectWrap">
+          <span>Execution Mode (Local Live)</span>
+          <select id="modeSelect">
+            <option value="both">both (Research + Generate + Audit + Publish)</option>
+            <option value="generate">generate (Generate Chapters Only)</option>
+            <option value="audit">audit (Audit Existing Artifacts)</option>
+          </select>
+        </label>
+
+        <div class="btn-group">
+          <button id="runBtn" class="btn btn-primary" type="button">Load Scenario</button>
+          <button id="repairBtn" class="btn btn-secondary" type="button" disabled>Targeted Repair Failed Chapter</button>
+        </div>
+      </div>
+
+      <div class="status-strip" id="statusStrip">
+        <div class="stat-box">
+          <span class="stat-label">Run Status</span>
+          <strong id="runStatusVal">—</strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Publication Gate</span>
+          <strong id="pubStatusVal">—</strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Exit Code</span>
+          <strong id="exitCodeVal">—</strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Passing Chapters</span>
+          <strong id="passingCountVal">—</strong>
+        </div>
+      </div>
+      <div id="pubBanner" class="pub-banner hidden"></div>
+    </section>
+
+    <nav class="tabs">
+      <button class="tab-btn active" data-tab="chaptersTab">Chapters &amp; RAG Evidence</button>
+      <button class="tab-btn" data-tab="rubricTab">Audit Rubric &amp; Hard-Fail Gates</button>
+      <button class="tab-btn" data-tab="markdownTab">Compiled SOP Output</button>
+    </nav>
+
+    <section id="chaptersTab" class="tab-panel active">
+      <div class="workspace-grid">
+        <aside class="chapter-list card" id="chapterList"></aside>
+        <article class="chapter-detail card" id="chapterDetail">
+          <p class="muted">Select a chapter on the left to inspect procedures, citations, RAG chunks, and audit findings.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="rubricTab" class="tab-panel">
+      <div class="card">
+        <h2>100-Point Parameter Audit &amp; Hard-Fail Matrix</h2>
+        <div class="table-wrap">
+          <table id="rubricTable">
+            <thead>
+              <tr>
+                <th>Chapter</th>
+                <th>Status</th>
+                <th>Completeness (25)</th>
+                <th>Evidence (25)</th>
+                <th>Static (20)</th>
+                <th>Roles (15)</th>
+                <th>Cross-Ch (10)</th>
+                <th>Hygiene (5)</th>
+                <th>Total (100)</th>
+                <th>Hard-Fail Gates</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="markdownTab" class="tab-panel">
+      <div class="card">
+        <div class="md-header">
+          <h2>Compiled Deliverable (`SOP_COMPLETE.md`)</h2>
+          <button id="downloadMdBtn" class="btn btn-secondary" type="button">Download SOP_COMPLETE.md</button>
+        </div>
+        <pre id="markdownPreview" class="md-preview"></pre>
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
