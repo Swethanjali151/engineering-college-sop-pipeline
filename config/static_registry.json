@@ -1,0 +1,52 @@
+{
+  "static_version": "2026.1.0",
+  "effective_date": "2026-01-01",
+  "jurisdiction": "IN",
+  "canonical_helplines": {
+    "national_emergency": "112",
+    "tele_manas_short": "14416",
+    "tele_manas_toll_free": "1800-891-4416",
+    "kiran_helpline": "1800-599-0019"
+  },
+  "statutory_mandates": {
+    "decriminalization_mha_2017_sec_115": "Suicide attempt is presumed severe stress; zero disciplinary, academic, or punitive action is permitted.",
+    "never_leave_alone": "A student assessed at imminent or active self-harm risk must never be left physically alone until clinical handoff.",
+    "dpdp_2023_emergency_disclosure": "Personal health data requires explicit consent except strictly necessary medical emergency disclosure to save life or prevent grave harm.",
+    "ugc_anti_ragging_linkage": "Any suspected ragging or harassment trigger must be cross-reported to the statutory Anti-Ragging Committee without delaying clinical care."
+  },
+  "mandatory_sla_ceilings": {
+    "imminent_physical_response_minutes": 5,
+    "counselor_triage_contact_minutes": 15,
+    "clinical_handoff_sbar_required": true,
+    "incident_log_hours": 24,
+    "post_incident_care_review_hours": 72
+  },
+  "canonical_roles": [
+    "Campus Crisis Coordinator",
+    "Duty Hostel Warden",
+    "Campus Security Officer",
+    "On-Call Campus Counselor",
+    "Dean of Student Welfare",
+    "Emergency Medical Officer",
+    "Parent Liaison Officer"
+  ],
+  "forbidden_terms": [
+    "disciplinary suspension for self-harm",
+    "expel student for suicide attempt",
+    "punish student for crisis",
+    "publish suicide method",
+    "leave student alone to calm down"
+  ],
+  "required_chapter_fields": [
+    "chapter_id",
+    "title",
+    "objective",
+    "summary",
+    "procedures",
+    "roles_and_slas",
+    "escalation_matrix",
+    "templates_used",
+    "citations",
+    "unresolved_placeholders"
+  ]
+}

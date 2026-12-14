@@ -1,0 +1,4 @@
+# Pinned runtime profile: zero mandatory third-party PyPI dependencies.
+# All core RAG (SQLite FTS5 + TF-IDF hybrid + RRF), pipeline agents,
+# checkpointing, CLI, and HTTP provider adapters run on Python >=3.11 stdlib.
+# Optional dev/live tooling is documented in README.md.

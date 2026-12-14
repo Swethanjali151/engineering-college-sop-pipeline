@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sop-pipeline"
+version = "1.0.0"
+description = "Engineering College Mental Wellness Crisis Response SOP Production Pipeline with Hybrid RAG, Fault-Tolerant Checkpointing, and Rubric Auditing"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+sop-pipeline = "sop_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,13 @@
+{
+  "profile_id": "campus-default-2026",
+  "institution_name": "National Institute of Engineering & Technology (NIET Campus)",
+  "city_state": "Bengaluru, Karnataka, India",
+  "student_population": 4800,
+  "hostel_blocks": ["Aryabhata Hostel", "Visvesvaraya Hostel", "Kalpana Chawla Hostel", "Ramanujan PG Block"],
+  "campus_health_center": "NIET 24x7 Campus Infirmary (Block C Ground Floor)",
+  "empanelled_hospital": "St. Martha's Regional Emergency & Psychiatric Center (3.2 km, 9 min ambulance transit)",
+  "campus_counseling_center": "Student Wellness & Resilience Cell (SWRC), Academic Block B, Room 104",
+  "local_security_desk": "Ext. 9999 / +91-80-2200-9999",
+  "counselors_on_roster": 4,
+  "academic_term": "2026-2027"
+}

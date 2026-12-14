@@ -1,0 +1,86 @@
+{
+  "sop_id": "EC-MWCR-SOP-2026",
+  "sop_title": "Engineering College Mental Wellness Crisis Response Standard Operating Procedure",
+  "chapters": [
+    {
+      "chapter_id": "CH01",
+      "sequence": 1,
+      "title": "Governance, Legal Mandate & Scope",
+      "objective": "Establish statutory authority, zero-punitive policy, institutional scope across academic and hostel units, and legal compliance under MHA 2017, UGC guidelines, and DPDP Act 2023.",
+      "dependencies": [],
+      "required_corpora": ["legal_regulatory", "institutional_ops"],
+      "key_topics": ["Mental Healthcare Act 2017 Section 115", "UGC Student Wellness", "DPDP Act emergency exception", "zero-punitive policy", "role governance"],
+      "max_output_tokens": 2000
+    },
+    {
+      "chapter_id": "CH02",
+      "sequence": 2,
+      "title": "24/7 Crisis Detection, Gatekeeper Triage & Risk Stratification",
+      "objective": "Define behavioural and academic distress indicators, non-clinical gatekeeper boundaries, and 3-tier risk stratification (Low, Moderate, Imminent).",
+      "dependencies": ["CH01"],
+      "required_corpora": ["public_health", "institutional_ops"],
+      "key_topics": ["gatekeeper triage", "NIMHANS gatekeeper", "C-SSRS risk levels", "warning signs", "15 minute counselor triage SLA"],
+      "max_output_tokens": 2100
+    },
+    {
+      "chapter_id": "CH03",
+      "sequence": 3,
+      "title": "Immediate Imminent-Risk Response & Emergency Medical Evacuation",
+      "objective": "Provide minute-by-minute life-safety actions for active self-harm, suicide attempt, or acute psychiatric crisis in hostels, labs, or academic blocks.",
+      "dependencies": ["CH01", "CH02"],
+      "required_corpora": ["public_health", "institutional_ops", "approved_templates"],
+      "key_topics": ["5 minute response SLA", "never leave alone", "112 ambulance", "means restriction", "Campus Security Officer", "hospital evacuation"],
+      "max_output_tokens": 2200
+    },
+    {
+      "chapter_id": "CH04",
+      "sequence": 4,
+      "title": "Clinical Handoff, Tele-MANAS Escalation & On-Campus Counseling Workflow",
+      "objective": "Standardize SBAR clinical handoff from first responders to On-Call Campus Counselor, Tele-MANAS (14416), KIRAN, and empanelled psychiatric care.",
+      "dependencies": ["CH02", "CH03"],
+      "required_corpora": ["legal_regulatory", "public_health", "approved_templates"],
+      "key_topics": ["SBAR handoff", "Tele-MANAS 14416", "1800-891-4416", "KIRAN 1800-599-0019", "counselor intake"],
+      "max_output_tokens": 2100
+    },
+    {
+      "chapter_id": "CH05",
+      "sequence": 5,
+      "title": "Family Notification, Consent & Privacy Safeguards",
+      "objective": "Govern adult student consent, DPDP emergency next-of-kin notification exceptions, trained caller protocols, and encrypted clinical record access.",
+      "dependencies": ["CH01", "CH04"],
+      "required_corpora": ["legal_regulatory", "institutional_ops", "approved_templates"],
+      "key_topics": ["DPDP Act consent", "emergency notification", "Parent Liaison Officer", "parent call script", "confidentiality"],
+      "max_output_tokens": 2000
+    },
+    {
+      "chapter_id": "CH06",
+      "sequence": 6,
+      "title": "Hostel, Academic & Peer-Environment Stabilization",
+      "objective": "Coordinate Duty Hostel Wardens and Dean of Student Welfare for medical leave, exam deferral without transcript stigma, and safe re-entry.",
+      "dependencies": ["CH02", "CH03", "CH05"],
+      "required_corpora": ["legal_regulatory", "institutional_ops"],
+      "key_topics": ["academic accommodation", "exam deferral", "hostel safety check", "non-punitive re-entry", "Dean of Student Welfare"],
+      "max_output_tokens": 2000
+    },
+    {
+      "chapter_id": "CH07",
+      "sequence": 7,
+      "title": "Postvention, Contagion Mitigation & Campus Communication",
+      "objective": "Govern WHO/CDC safe campus messaging, rumor and media control, psychological first aid, and high-risk peer outreach after a severe crisis or death.",
+      "dependencies": ["CH01", "CH03", "CH05"],
+      "required_corpora": ["public_health", "institutional_ops"],
+      "key_topics": ["WHO safe messaging", "CDC postvention", "contagion mitigation", "media boundary", "grief counseling"],
+      "max_output_tokens": 2100
+    },
+    {
+      "chapter_id": "CH08",
+      "sequence": 8,
+      "title": "Incident Documentation, Audit Trail, Drills & Continuous Improvement",
+      "objective": "Define 24-hour incident logging, 72-hour care reviews, quarterly hostel/security drills, KPIs, and annual static-registry governance.",
+      "dependencies": ["CH01", "CH04", "CH06", "CH07"],
+      "required_corpora": ["institutional_ops", "approved_templates"],
+      "key_topics": ["24 hour incident log", "72 hour review", "quarterly mock drill", "KPIs", "annual SOP review"],
+      "max_output_tokens": 2000
+    }
+  ]
+}
